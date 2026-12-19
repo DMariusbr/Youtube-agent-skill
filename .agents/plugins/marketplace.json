@@ -1,0 +1,20 @@
+{
+  "name": "mmm-studio-marketplace",
+  "interface": {
+    "displayName": "MMM Studio Tools"
+  },
+  "plugins": [
+    {
+      "name": "mmm-studio-youtube-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mmm-studio-youtube-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    }
+  ]
+}

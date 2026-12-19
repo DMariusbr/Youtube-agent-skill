@@ -1,0 +1,25 @@
+{
+  "name": "mmm-studio-youtube-agent",
+  "version": "1.0.0",
+  "description": "A practical YouTube creator toolkit: channel audits, SEO, titles and thumbnails, scripts, retention, editing, comments, planning, chapters and Shorts.",
+  "author": {
+    "name": "MMM Studio"
+  },
+  "homepage": "https://github.com/DMariusbr/Youtube-agent-skill",
+  "repository": "https://github.com/DMariusbr/Youtube-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "creator",
+    "video-seo",
+    "channel-audit",
+    "content-planning",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MMM Studio YouTube Agent",
+    "shortDescription": "Audit, plan and optimize YouTube content",
+    "longDescription": "Eleven reusable YouTube workflows for channel audits, SEO metadata, title-thumbnail pairing, scripts, retention analysis, editing decisions, comments, chapters, upload planning, Shorts discovery and niche research. Drafting and analysis are safe by default; publishing or changing channel data requires explicit authorization and a connected YouTube integration."
+  }
+}
